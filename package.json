@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@auth/mongodb-adapter": "^2.4.0",
-    "@consumet/extensions": "^1.8.1",
+    "@consumet/extensions": "^1.8.8",
     "@ducanh2912/next-pwa": "^10.2.2",
     "@headlessui/react": "^1.7.17",
     "@next/bundle-analyzer": "^14.1.0",
@@ -20,6 +20,7 @@
     "axios": "^1.6.5",
     "disqus-react": "^1.1.5",
     "framer-motion": "^10.18.0",
+    "got-scraping": "^4.0.1",
     "hls.js": "^1.5.15",
     "ioredis": "^5.3.2",
     "media-icons": "^1.1.4",
